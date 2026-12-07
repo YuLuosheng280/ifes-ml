@@ -1,0 +1,9 @@
+/build/
+/runs/
+/CMakeUserPresets.json
+/libs/linux-*/
+/libs/windows-x64-msvc-impi-cpu/
+/libs/sources/*.tar.gz
+/libs/sources/*.part
+__pycache__/
+*.pyc
