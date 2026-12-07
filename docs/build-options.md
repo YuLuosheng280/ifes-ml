@@ -1,5 +1,9 @@
 # Build and launch options
 
+## Single NVIDIA GPU on Windows
+
+Use the [native Windows CUDA guide](windows-cuda.md) for the Intel MPI build and direct solver invocation.
+
 ## Multiple NVIDIA GPUs on one node
 
 Build R19 using the [CUDA instructions](../README.md#build-and-run-on-nvidia-gpus). In `tools/launch.py cuda N`, replace `N` with the number of GPUs assigned to the job. The launcher selects from the GPUs visible to CUDA and binds one MPI rank to each selected GPU. All selected GPUs must support peer access through CUDA IPC. Use the same CUDA-aware Open MPI and UCX libraries at build and run time. Set `R19_OUT` to keep the UCX logs if you need to diagnose device communication.

@@ -6,6 +6,8 @@ IFES-ML (Implicit Finite Element Solver for Machining Loads) simulates the three
 
 ### Build and run on NVIDIA GPUs
 
+For one NVIDIA GPU on native Windows, see the [Windows CUDA build and run guide](docs/windows-cuda.md). The commands below are for Linux.
+
 On Linux, install a C++17 compiler, CMake 3.20 or later, Python 3, curl, BLAS/LAPACK, an NVIDIA driver, the CUDA 12 toolkit, and CUDA-aware Open MPI. For multiple GPUs on one node, also install UCX with CUDA support and use GPUs that support peer access. The installer below builds PETSc 3.26.1 with CUDA, p4est/libsc 2.8.7, Eigen 3.4.1, and zlib 1.3.1.
 
 From the repository root, run the following. Set `CMAKE_CUDA_ARCHITECTURES` for your GPU. The example shows `75` for an NVIDIA T4.
